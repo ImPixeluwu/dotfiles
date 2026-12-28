@@ -1,0 +1,11 @@
+arduino-ide-bin
+docker-desktop
+fstl
+hypr-zoom
+libinput-gestures
+linux-wifi-hotspot
+localsend-bin
+mujoco
+nautilus-backspace
+opencode-beta
+snapd

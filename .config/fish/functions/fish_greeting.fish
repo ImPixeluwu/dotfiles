@@ -1,0 +1,10 @@
+function fish_greeting
+#    echo -ne '\x1b[38;5;16m'  # Set colour to primary
+#    echo '     ______           __          __  _       '
+#    echo '    / ____/___ ____  / /__  _____/ /_(_)___ _ '
+#    echo '   / /   / __ `/ _ \/ / _ \/ ___/ __/ / __ `/ '
+#    echo '  / /___/ /_/ /  __/ /  __(__  ) /_/ / /_/ /  '
+#    echo '  \____/\__,_/\___/_/\___/____/\__/_/\__,_/   '
+#    set_color normal
+    anifetch club-penguin-dance.gif -ca "--symbols ascii-space --fg-only --bg green --threshold 0.01"
+end

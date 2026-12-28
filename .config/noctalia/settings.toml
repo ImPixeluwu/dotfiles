@@ -1,0 +1,101 @@
+# Noctalia v5 config, migrated from the v4 settings.json on 2026-11-03.
+# v4 originals: ~/.config/noctalia-v4-backup-2026-11-03/
+#
+# Changes made from the Settings window are saved to
+# ~/.local/state/noctalia/settings.toml and take priority over this file.
+
+[audio]
+# v4 had no feedback sounds
+enable_sounds = false
+
+[bar]
+order = [ "default" ]
+
+    [bar.default]
+    position = "bottom"
+    capsule = true
+    background_opacity = 0.0
+    show_on_workspace_switch = true
+    widget_spacing = 6
+    margin_ends = 0
+    start = [ "control-center", "launcher", "cpu", "active_window", "media" ]
+    center = [ "workspaces" ]
+    end = [ "tray", "notifications", "clipboard", "network", "brightness", "volume", "battery", "clock" ]
+
+[dock]
+enabled = true
+auto_hide = true
+position = "top"
+# Auto-hidden dock must not reserve space, or windows leave a gap at the top
+reserve_space = false
+
+[idle]
+behavior_order = [ "screen-off", "lock", "lock-and-suspend" ]
+pre_action_fade_seconds = 5.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    timeout = 600.0
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 660.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = true
+    timeout = 1800.0
+
+[location]
+address = "City, Country"
+auto_locate = false
+
+[nightlight]
+enabled = true
+temperature_day = 6500
+temperature_night = 4000
+
+[notification]
+background_opacity = 1.0
+position = "top_right"
+
+[osd]
+background_opacity = 1.0
+position = "top_right"
+hide_delay_ms = 2000
+
+[shell]
+avatar_path = "/home/pixel/Downloads/zerochu.jpg"
+telemetry_enabled = false
+
+    [shell.launcher]
+    app_grid = true
+    categories = true
+    sort_by_usage = true
+
+[theme]
+mode = "dark"
+source = "custom"
+custom_palette = "Catppuccin Lavender"
+sync_color_scheme = true
+
+    [theme.templates]
+    builtin_ids = [ "hyprland" ]
+    # spicetify was enabled in v4 too; add it back here if you install spicetify
+    community_ids = [ "hyprtoolkit", "vscode" ]
+
+[wallpaper]
+directory = "/home/pixel/Pictures/Wallpapers"
+fill_mode = "crop"
+transition = [ "fade", "disc", "stripes", "wipe", "pixel", "honeycomb" ]
+transition_duration = 1500.0
+
+[weather]
+enabled = true
+unit = "metric"
+
+[widget.clock]
+type = "clock"
+format = "{:%a, %b %d %I:%M %p}"

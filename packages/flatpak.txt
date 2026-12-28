@@ -1,0 +1,5 @@
+com.bambulab.BambuStudio
+com.freerdp.FreeRDP
+com.orcaslicer.OrcaSlicer
+com.rtosta.zapzap
+org.gimp.GIMP

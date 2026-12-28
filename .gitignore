@@ -1,0 +1,8 @@
+*.bak
+*.save
+*.swp
+*~
+.env
+*.pem
+*.key
+id_*

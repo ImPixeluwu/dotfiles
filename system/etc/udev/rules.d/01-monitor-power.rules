@@ -1,0 +1,4 @@
+# Charger unplugged (online=0)
+SUBSYSTEM=="power_supply", ATTR{online}=="0", RUN+="/usr/local/bin/ac_refresh.sh bat"
+# Charger plugged in (online=1)
+SUBSYSTEM=="power_supply", ATTR{online}=="1", RUN+="/usr/local/bin/ac_refresh.sh ac"
